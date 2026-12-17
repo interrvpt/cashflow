@@ -9,7 +9,7 @@ Os arquivos prontos para publicação estão na raiz. O arquivo `source.zip` con
 
 ## Usar
 
-- No primeiro acesso, crie uma senha de pelo menos 8 caracteres. Guarde-a: não existe recuperação de senha.
+- No primeiro acesso, crie uma senha de pelo menos 4 caracteres. Guarde-a: não existe recuperação de senha.
 - Para incluir um histórico existente, use **Importar histórico** e selecione o JSON privado. Confira os lançamentos e os créditos antes de importar.
 - Registre novos recebimentos das plataformas e créditos do banco manualmente. Um crédito com vínculo provável deve ser conferido antes de ser marcado como confirmado.
 - Use **Exportar backup** regularmente. O arquivo exportado é JSON legível, sem criptografia; mantenha-o em local privado e não o envie ao GitHub.
